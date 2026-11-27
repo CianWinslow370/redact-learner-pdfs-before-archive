@@ -1,0 +1,2 @@
+"""Edtech document archive example."""
+
